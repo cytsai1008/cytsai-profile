@@ -60,9 +60,6 @@ export default defineConfig({
     },
     optimizeDeps: {
       include: ["photoswipe", "photoswipe/lightbox"],
-    },
-  },
-});
       // native .node binary; the dep optimizer cannot bundle it
       exclude: ["@resvg/resvg-js"],
     },
@@ -71,3 +68,6 @@ export default defineConfig({
       // @vue/runtime-dom raw while components get the pre-bundled vue: two Vue
       // runtimes, and inject() in @lucide/vue fails during SSR. Bundle it with vue.
       ssr: { optimizeDeps: { include: ["@vue/runtime-dom"] } },
+    },
+  },
+});
