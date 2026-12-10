@@ -41,6 +41,7 @@ const about = defineCollection({
         dept: z.string().optional(),
         degree: z.string().optional(),
         school: z.string(),
+        bullets: z.array(z.string()).optional(),
       })
     ),
     projectsTitle: z.string(),

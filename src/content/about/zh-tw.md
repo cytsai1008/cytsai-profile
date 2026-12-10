@@ -26,6 +26,8 @@ education:
     dept: "電機系"
     degree: "學士"
     school: "銘傳大學"
+    bullets:
+      - "參展 2026 銘傳大學電機資訊學院聯合資訊展 - 基於電腦視覺辨識與自主巡邏車定位之停車管理系統"
   - period: "2020 - 2023"
     school: "國立新竹高中"
 projectsTitle: 專案

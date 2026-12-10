@@ -105,13 +105,22 @@ const nameHtml = about.name.replace(/[()]/g, (m) => `<span class="paren-nudge">$
             about.education.map((edu) => (
               <li class="m-0 grid items-baseline gap-x-6 gap-y-2 py-6 first:pt-0 last:pb-0 sm:grid-cols-[8rem_1fr] sm:gap-y-1">
                 <p class="m-0 font-mono-maple text-sm text-fg-muted tabular-nums">{edu.period}</p>
-                <h3 class="title-flush m-0 flex flex-wrap gap-x-4 gap-y-1 leading-snug font-bold text-fg">
-                  {edu.dept && <span class="text-xl">{edu.dept}</span>}
-                  <span class={edu.dept ? "text-base font-normal text-fg-muted" : "text-xl"}>
-                    {edu.school}
-                    {edu.degree && ` ${edu.degree}`}
-                  </span>
-                </h3>
+                <div>
+                  <h3 class="title-flush m-0 flex flex-wrap gap-x-4 gap-y-1 leading-snug font-bold text-fg">
+                    {edu.dept && <span class="text-xl">{edu.dept}</span>}
+                    <span class={edu.dept ? "text-base font-normal text-fg-muted" : "text-xl"}>
+                      {edu.school}
+                      {edu.degree && ` ${edu.degree}`}
+                    </span>
+                  </h3>
+                  {edu.bullets && (
+                    <ul class="m-0 mt-3 list-disc space-y-1 p-0 pl-5 text-sm text-fg-muted">
+                      {edu.bullets.map((line) => (
+                        <li>{line}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
               </li>
             ))
           }

@@ -26,6 +26,8 @@ education:
     dept: "电机系"
     degree: "学士"
     school: "铭传大学"
+    bullets:
+      - "参展 2026 铭传大学电机资讯学院联合资讯展 - 基于电脑视觉辨识与自主巡逻车定位之停车管理系统"
   - period: "2020 - 2023"
     school: "国立新竹高中"
 projectsTitle: 项目

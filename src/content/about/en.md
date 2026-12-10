@@ -26,6 +26,8 @@ education:
     dept: "Dept. of Electrical Engineering"
     degree: "Bachelor's degree"
     school: "Ming Chuan University"
+    bullets:
+      - "Exhibited at the 2026 Ming Chuan University School of Electrical and Information Engineering Information Technology Exhibition - Parking Management System Based on Computer Vision Recognition and Autonomous Patrol Vehicle Localization"
   - period: "2020 - 2023"
     school: "National Hsinchu Senior High School"
 projectsTitle: Projects
