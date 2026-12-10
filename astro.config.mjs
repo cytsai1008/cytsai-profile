@@ -63,3 +63,11 @@ export default defineConfig({
     },
   },
 });
+      // native .node binary; the dep optimizer cannot bundle it
+      exclude: ["@resvg/resvg-js"],
+    },
+    environments: {
+      // @astrojs/vue leaves vue/server-renderer un-bundled, so it imports
+      // @vue/runtime-dom raw while components get the pre-bundled vue: two Vue
+      // runtimes, and inject() in @lucide/vue fails during SSR. Bundle it with vue.
+      ssr: { optimizeDeps: { include: ["@vue/runtime-dom"] } },
